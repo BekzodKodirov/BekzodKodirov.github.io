@@ -41,7 +41,7 @@ nav a { padding-block: .65rem; }
 nav a:hover, .text-link:hover { text-decoration: underline; text-underline-offset: .28em; }
 .hero-grid { display: grid; grid-template-columns: 1fr 1.03fr; gap: clamp(36px, 5vw, 76px); align-items: center; padding-top: clamp(58px, 6vw, 92px); padding-bottom: clamp(68px, 6.2vw, 100px); }
 .location { color: var(--accent); }
-h1 { font-size: clamp(5rem, 8.9vw, 8.7rem); font-weight: 575; line-height: .90; letter-spacing: -.08em; margin: 23px 0 28px -.063em; }
+h1 { font-size: clamp(5rem, 8.9vw, 8.7rem); font-weight: 575; line-height: .90; letter-spacing: -.064em; margin: 23px 0 28px -.063em; }
 .role { font-size: clamp(1.2rem, 1.9vw, 1.8rem); font-weight: 500; line-height: 1.2; letter-spacing: -.04em; }
 .intro-copy { max-width: 39ch; color: #c2cbc5; margin-top: 13px; }
 .actions { display: flex; flex-wrap: wrap; gap: 18px 26px; align-items: center; margin-top: 28px; }
@@ -71,8 +71,9 @@ figcaption { display: flex; justify-content: space-between; gap: 6px 18px; flex-
 .photo-link:hover img { outline: 2px solid #65794d; outline-offset: -2px; }
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(46px, 5.4vw, 80px) clamp(24px, 3.4vw, 52px); margin-top: clamp(46px, 5.5vw, 88px); }
 .frame { background: #dce0d9; }
-.frame img { width: 100%; aspect-ratio: 1.35; object-fit: cover; object-position: center 50%; }
-.training img { object-position: 50% 48%; }
+.frame img { width: 100%; aspect-ratio: 1.15; object-fit: cover; object-position: center 50%; }
+.training img { object-position: 50% 17%; }
+.vehicle img { object-position: 50% 80%; }
 .cotton img { object-position: 50% 42%; }
 .project .eyebrow { margin: 20px 0 9px; color: var(--muted); }
 .project h3, .factory h3 { font-size: clamp(1.8rem, 3vw, 2.8rem); }
@@ -124,7 +125,7 @@ footer .actions { margin: 0; }
   .intro-copy { max-width: 45ch; }
   .actions { margin-top: 21px; }
   .lead-photo { min-height: auto; }
-  .lead-photo img { position: static; height: auto; aspect-ratio: 1.16; object-position: center 53%; }
+  .lead-photo img { position: static; height: auto; aspect-ratio: 1; object-position: center 53%; }
   .lead-copy { padding: clamp(22px, 4.5vw, 35px); }
   .lead-copy h3 { margin: 13px 0 17px; }
   .grid { gap: 42px; }
